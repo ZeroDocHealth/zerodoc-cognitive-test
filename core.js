@@ -395,7 +395,7 @@
   // returns { form } or { error }
   function importForm(text) {
     let o; try { o = typeof text === "string" ? JSON.parse(text) : text; } catch (_) { return { error: "That file is not valid JSON." }; }
-    if (!o || o.schema !== SCHEMA || !o.items) return { error: "That file is not a Cognitive Exam form." };
+    if (!o || o.schema !== SCHEMA || !o.items) return { error: "That file is not a ZeroDoc Cognitive Test form." };
     const f = Object.assign({}, o.items, { name: String(o.name || "Imported form") });
     const base = defaultForm(f.name); // fill in anything a newer/older file lacks
     const merged = Object.assign({}, base, f, { ext: Object.assign({}, base.ext, f.ext || {}), extra: Object.assign({}, base.extra, f.extra || {}) });

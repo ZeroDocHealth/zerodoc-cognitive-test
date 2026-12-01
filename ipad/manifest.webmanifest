@@ -1,6 +1,6 @@
 {
-  "name": "Cognitive Exam (iPad)",
-  "short_name": "Cognitive Exam",
+  "name": "ZeroDoc Cognitive Test (iPad)",
+  "short_name": "ZeroDoc Cognitive Test",
   "description": "Informal, customizable cognitive exam. Not validated and not diagnostic. Runs entirely in the browser.",
   "id": "./",
   "start_url": "./",

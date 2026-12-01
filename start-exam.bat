@@ -1,12 +1,12 @@
 @echo off
-rem Starts a tiny local web server for the Cognitive Exam and opens the Windows version in your default browser.
+rem Starts a tiny local web server for the ZeroDoc Cognitive Test and opens the Windows version in your default browser.
 rem Speech recognition only works from http://localhost (not from a double-clicked index.html).
-title Cognitive Exam server
+title ZeroDoc Cognitive Test server
 setlocal
 cd /d "%~dp0"
 cls
 echo ==========================================================
-echo   COGNITIVE EXAM - starting a small server on this computer
+echo   ZERODOC COGNITIVE TEST - starting a small server on this computer
 echo ==========================================================
 echo.
 echo Folder: %~dp0

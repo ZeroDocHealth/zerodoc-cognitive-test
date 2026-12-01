@@ -1,6 +1,6 @@
 {
-  "name": "Cognitive Exam (Windows)",
-  "short_name": "Cognitive Exam",
+  "name": "ZeroDoc Cognitive Test (Windows)",
+  "short_name": "ZeroDoc Cognitive Test",
   "description": "Informal, customizable cognitive exam. Not validated and not diagnostic. Runs entirely in the browser.",
   "id": "./",
   "start_url": "./",

@@ -1,4 +1,4 @@
-COGNITIVE EXAM  (v4.0: customizable, iPad + Windows)
+ZERODOC COGNITIVE TEST  (v4.0: customizable, iPad + Windows)
 ====================================================
 An informal, customizable cognitive exam. It has NOT been validated, it has no norms or cut-off
 scores, and it is NOT diagnostic. Use it only as one piece of information alongside clinical
@@ -15,7 +15,7 @@ Both load exactly the same code (app.js, core.js, setup.js ...), the same item b
 scoring, and they share the same saved forms (same browser storage when hosted at one address), so
 results are comparable. The platform is recorded in every result export.
 All paths are relative, so the folder works from any address or sub-folder, for example
-https://<account>.github.io/<repo>/ipad/ now and under a different repo name later.
+https://zerodochealth.github.io/zerodoc-cognitive-test/ipad/ and /windows/.
 
 HOW THE EXAM FLOWS
 ------------------

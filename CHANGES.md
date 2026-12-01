@@ -1,3 +1,7 @@
+# ZeroDoc Cognitive Test
+
+The app was renamed from Cognitive Exam to **ZeroDoc Cognitive Test** (page titles, headings, manifests, README, and the `tool` field in result exports). Test content and scoring are unchanged. Hosted at https://zerodochealth.github.io/zerodoc-cognitive-test/.
+
 # Cognitive Exam v4.0: changes from v3
 
 Informal cognitive exam. **Not validated and not diagnostic.** All items are original.

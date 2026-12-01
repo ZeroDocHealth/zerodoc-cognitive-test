@@ -1,4 +1,4 @@
-/* Cognitive Exam v4.0 - shared core app for BOTH entry pages (/ipad/ and /windows/).
+/* ZeroDoc Cognitive Test v4.0 - shared core app for BOTH entry pages (/ipad/ and /windows/).
  * The entry page only sets <html data-platform="ipad|windows">; items, scoring, banks, forms and exports
  * are identical so results stay comparable. Self-contained, runs from file://.
  * Nothing about the current session's answers is exposed on window or written into input values.
@@ -1078,7 +1078,7 @@
   function exportObject() {
     const t = totals(), mem = S.memory;
     return {
-      tool: "Cognitive Exam v" + APP_VERSION + " (unvalidated; not diagnostic)",
+      tool: "ZeroDoc Cognitive Test v" + APP_VERSION + " (unvalidated; not diagnostic)",
       appVersion: APP_VERSION, platform: PLATFORM,
       sessionId: S.sess.id, participantId: S.sess.participantId || "",
       formName: S.form.name, formHash: S.formHash,
@@ -1290,7 +1290,7 @@
     const summary = h("div", { class: "warn-box hidden", "data-k": "err-summary", role: "alert" });
 
     setupNodes = [
-      h("h2", null, "Cognitive Exam: examiner setup"),
+      h("h2", null, "ZeroDoc Cognitive Test: examiner setup"),
       h("p", { class: "muted" }, "About 15\u201320 minutes. You choose the items below (or press Randomize). When you press Continue the setup is hidden, so the examinee never sees the words, digits or sentences. Items disappear after they are shown and the examinee cannot go back."),
       h("div", { class: "warn-box" }, "Informal cognitive exam. It has not been validated and is not diagnostic. Best used with a clinician present: for example, a clinician can score spoken answers and judge the drawings."),
       platformHints(),

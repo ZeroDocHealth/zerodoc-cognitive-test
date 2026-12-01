@@ -1,4 +1,4 @@
-# Tiny local web server for the Cognitive Exam (Windows PowerShell 5.1+, no extra software).
+# Tiny local web server for the ZeroDoc Cognitive Test (Windows PowerShell 5.1+, no extra software).
 # Serves THIS folder on http://localhost:8765/ (this computer only) and opens the Windows version in your default browser.
 # If the "localhost" address cannot be registered it falls back to http://127.0.0.1:8765/.
 # Close the window or press Ctrl+C to stop.
@@ -44,7 +44,7 @@ if ($null -eq $listener) {
 }
 
 Write-Host ""
-Write-Host "Cognitive Exam is running at $url" -ForegroundColor Green
+Write-Host "ZeroDoc Cognitive Test is running at $url" -ForegroundColor Green
 Write-Host "  Windows version: ${url}windows/"
 Write-Host "  iPad version:    ${url}ipad/   (the iPad itself should use the https:// web address instead)"
 Write-Host ""
