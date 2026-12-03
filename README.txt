@@ -129,6 +129,7 @@ FILES
 index.html, choose.js                chooser page
 ipad/, windows/                      the two entry pages and their manifests
 app.js, core.js, setup.js, ui.js, speech.js, assets.js, styles.css     the app (shared)
-icon-*.png, apple-touch-icon.png, _headers, .nojekyll    icons and hosting helpers
+icons/                                   app icons (Home Screen, favicon, PWA)
+_headers, .nojekyll                      hosting helpers
 start-exam.bat, serve.ps1            local launcher for Windows (PowerShell 5.1+)
 CHANGES.md                           what is new in v4
